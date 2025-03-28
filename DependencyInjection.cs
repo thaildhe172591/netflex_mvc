@@ -7,7 +7,6 @@ using Netflex.Exceptions.Handler;
 using Netflex.Models.Configs;
 using Microsoft.AspNetCore.Identity.UI.Services;
 using Microsoft.AspNetCore.Authentication.OAuth;
-using Microsoft.Extensions.Options;
 
 namespace Netflex;
 public static class DependencyInjection

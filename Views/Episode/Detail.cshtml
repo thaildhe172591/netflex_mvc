@@ -45,7 +45,7 @@
             <h5 class="mb-0" style="color: whitesmoke;">@ViewData["SerieTitle"] - Tập @Model.Number</h5>
 
             <div class="mt-2 genres">
-                @foreach (var genre in ViewBag.Genres)
+                @foreach (var genre in ViewBag.EpisodeGenres)
                 {
                     <a class="text-sm" href="@Url.Action("Index", "film", new { genreId = genre.Id })">@genre.Name</a>
                 }

@@ -90,7 +90,7 @@ public class EpisodeController : BaseController
         };
         var genreIds = _context.SerieGenres.Where(x => x.SerieId == episode.SerieId).Select(x => x.GenreId).ToList();
 
-        ViewBag.Genres = _unitOfWork.Repository<Genre>().Entities.Where(g => genreIds.Contains(g.Id)).ToList();
+        ViewBag.EpisodeGenres = _unitOfWork.Repository<Genre>().Entities.Where(g => genreIds.Contains(g.Id)).ToList();
 
         var actorIds = _context.SerieActors.Where(x => x.SerieId == episode.SerieId).Select(x => x.ActorId).ToList();
 

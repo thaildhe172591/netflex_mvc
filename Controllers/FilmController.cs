@@ -146,7 +146,7 @@ namespace Netflex.Controllers
                 .Select(fg => fg.GenreId)
                 .ToList();
 
-            ViewBag.Genres = _unitOfWork.Repository<Genre>()
+            ViewBag.FilmGenres = _unitOfWork.Repository<Genre>()
                 .Entities
                 .Where(g => genreIds.Contains(g.Id))
                 .ToList();
