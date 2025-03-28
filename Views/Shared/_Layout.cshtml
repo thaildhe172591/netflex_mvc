@@ -101,15 +101,18 @@
                         <li><a href="@Url.Action("index", "film", new { year = i })">@i</a></li>
                     }
                 </ul>
-                <a href="@Url.Action("detail", "serie", new { id = ViewBag.StarSeries[0].Id })"
-                    class="d-block movie-banner position-relative my-4">
-                    <div class="position-absolute bottom-0  movie-banner-content p-2">
-                        <p class="m-0 text-white text-truncate" style="max-width:10rem;">@ViewBag.StarSeries[0].Title
-                        </p>
-                        <span class="p-0 text-white-50">@ViewBag.StarSeries[0].ProductionYear</span>
-                    </div>
-                    <img src="@ViewBag.StarSeries[0].Poster" alt="Movie Poster">
-                </a>
+                @if (ViewBag.StarSeries.Count > 0)
+                {
+                    <a href="@Url.Action("detail", "serie", new { id = ViewBag.StarSeries[0].Id })"
+                        class="d-block movie-banner position-relative my-4">
+                        <div class="position-absolute bottom-0  movie-banner-content p-2">
+                            <p class="m-0 text-white text-truncate" style="max-width:10rem;">@ViewBag.StarSeries[0].Title
+                            </p>
+                            <span class="p-0 text-white-50">@ViewBag.StarSeries[0].ProductionYear</span>
+                        </div>
+                        <img src="@ViewBag.StarSeries[0].Poster" alt="Movie Poster">
+                    </a>
+                }
                 <div class="rank">
                     @for (int i = 1; i < ViewBag.StarSeries.Count; i++)
                     {
